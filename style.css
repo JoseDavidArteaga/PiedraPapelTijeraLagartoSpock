@@ -1,0 +1,126 @@
+:root {
+    /* Definimos una paleta de colores con variables CSS */
+    --color-primary: #ff6b6b;   /* Rojo */
+    --color-secondary: #4ecdc4; /* Turquesa */
+    --color-accent: #ffe66d;    /* Amarillo */
+    --color-background: #f7f7ff;/* Azul muy claro */
+    --color-text: #333;
+    --color-win: #4caf50;       /* Verde para victoria */
+    --color-lose: #f44336;      /* Rojo para derrota */
+    --color-draw: #2196f3;      /* Azul para empate */
+}
+
+body {
+    background: linear-gradient(135deg, var(--color-background), #e7e7ff);
+    font-family: 'Poppins', sans-serif; /* Usamos una fuente más moderna */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: var(--color-text);
+}
+
+.container {
+    text-align: center;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+h1 {
+    color: var(--color-primary);
+    margin-bottom: 10px;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.score-board {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 250px;
+    margin: 20px auto;
+    font-size: 2.5em;
+    font-weight: bold;
+    background-color: var(--color-secondary);
+    border-radius: 15px;
+    padding: 10px;
+    color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.score-board p {
+    font-size: 0.5em;
+    color: #fff;
+    font-weight: normal;
+}
+
+#user-score, #comp-score {
+    padding: 5px 15px;
+    background-color: var(--color-accent);
+    color: var(--color-text);
+    border-radius: 10px;
+}
+
+.result {
+    font-size: 1.5em;
+    font-weight: 600;
+    margin-bottom: 20px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    transition: background-color 0.5s ease;
+}
+
+/* Clases dinámicas de JavaScript para el resultado */
+.win {
+    background-color: var(--color-win);
+    color: #fff;
+}
+
+.lose {
+    background-color: var(--color-lose);
+    color: #fff;
+}
+
+.draw {
+    background-color: var(--color-draw);
+    color: #fff;
+}
+
+
+.choices {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Permite que los elementos pasen a la siguiente línea si no caben */
+    gap: 15px;
+}
+
+.choice {
+    padding: 15px;
+    border: 3px solid transparent;
+    border-radius: 50%;
+    cursor: pointer;
+    background-color: #f0f0f0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.choice:hover {
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    background-color: var(--color-accent);
+}
+
+.choice img {
+    height: 60px;
+    width: 60px;
+}
